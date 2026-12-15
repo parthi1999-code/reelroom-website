@@ -92,6 +92,6 @@
 
 /* Section that turns navy as it arrives */
 .fx-on [data-bgshift],.fx-on [data-bgshift] [data-cell]{background-color:#FFFFFF !important;transition:background-color .9s ease,color .9s ease}
-.fx-on [data-bgshift]{color:#17140F !important}
-.fx-on [data-bgshift].lit,.fx-on [data-bgshift].lit [data-cell]{background-color:#0D1D4A !important}
+.fx-on [data-bgshift]{color:#0F2233 !important}
+.fx-on [data-bgshift].lit,.fx-on [data-bgshift].lit [data-cell]{background-color:#063A5C !important}
 .fx-on [data-bgshift].lit{color:#FFFFFF !important}
